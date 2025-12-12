@@ -1,0 +1,123 @@
+/*This file contains css instructions for the movies-search-moses_web application*/
+:root {
+  --color-primary: #beccc7; 
+  --color-secondary: #bfdbfe;
+  --color-accent: #f59e0b; 
+  --color-text: #333;
+  --color-background: #ffffff;
+  --font-main: 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.landing-container {
+  width: 90%;
+  max-width: 800px;
+  padding: 40px;
+  margin: 40px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  color: #f0f0f0; 
+  
+  
+  background: linear-gradient(
+    135deg,               
+    #111111 0%,           
+    #333333 40%,           
+    #0f3d39 75%,           
+    #1a1a2e 100%           
+  );
+  
+  
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  font-family: 'Arial', sans-serif;
+
+}
+
+
+.main-header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.main-header h1 {
+  font-size: 2.5em;
+  color: var(--color-primary);
+  margin-bottom: 0.2em;
+}
+
+.tagline {
+  font-size: 1.2em;
+  color: #fff;
+  font-style: italic;
+}
+
+
+.main-content {
+  padding: 20px 0;
+}
+
+.main-content p {
+  margin-bottom: 25px;
+  font-size: 1.1em;
+}
+
+
+.watch-more-button {
+  background-color: var(--color-accent);
+  color: var(--color-background);
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.watch-more-button:hover {
+  background-color: #e38d00; 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.watch-more-button:active {
+  transform: translateY(0);
+}
+
+
+.main-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px dashed #ccc;
+  width: 100%;
+}
+
+.main-footer p {
+  font-size: 0.9em;
+  color: #777;
+}
