@@ -1,5 +1,6 @@
 import React from 'react';
 
+//this code is for the landing page for my movie search task 1
 function LandingPage() {
   return (
     <div className="landing-container">
